@@ -27,7 +27,7 @@
 
 ## 👋 About Me
 
-I'm a full-stack software engineer with **2+ years of professional experience** designing web applications, integrating AI/LLM capabilities into production products, and running cloud infrastructure that stays up under real traffic. I care about clean architecture, measurable performance, and code that outlives the sprint it was written in.
+I'm a full-stack software engineer with **3+ years of professional experience** designing web applications, integrating AI/LLM capabilities into production products, and running cloud infrastructure that stays up under real traffic. I care about clean architecture, measurable performance, and code that outlives the sprint it was written in.
 
 ```javascript
 const kenenisaBoru = {
